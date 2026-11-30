@@ -4,6 +4,10 @@
 ## Unreleased - 2026-11-30
 
 
+🔧 chore pom.xml: Bump project version to 1.11.8
+
+([2268576c62304bd](https://github.com/Lob2018/SudokuFX/commit/2268576c62304bd3d133e8264e98a487ee86488f))
+
 🔧 chore requirements.txt: Bump the python-dependencies
 
 ([b70654eeb02609e](https://github.com/Lob2018/SudokuFX/commit/b70654eeb02609e233a7c2948b556eb1a38f534a))
