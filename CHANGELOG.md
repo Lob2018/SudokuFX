@@ -1,79 +1,33 @@
 # Changelog
 
 
-## Unreleased - 2026-11-20
+## Unreleased - 2026-11-30
 
+
+🔧 chore harden-runner, setup-java, codeql-action, dependency-review-action, scorecard-action, qodana-action: Bumps the actions-dependencies
+
+([a0a9d8faac932d6](https://github.com/Lob2018/SudokuFX/commit/a0a9d8faac932d68e5823b134728aa99c9aa014c))
+
+## v1.11.7 - 2026-11-20
+
+
+📚 docs Doxygen
+
+([f7ab50bd043e4d0](https://github.com/Lob2018/SudokuFX/commit/f7ab50bd043e4d07bdfff0420ad62db53a8d9b85))
 
 🔧 chore pom.xml: Bump project version to 1.11.7
 
-([8ce3cc718badff5](https://github.com/Lob2018/SudokuFX/commit/8ce3cc718badff51053cdef23a10b87a6ad51e8c))
+([b3b491435add040](https://github.com/Lob2018/SudokuFX/commit/b3b491435add04058adc2d9e56795d48c46569d2))
 
 🐛 fix pom.xml: Restore JavaFX 26.0.2 to fix macOS x86_64 Prism SW fallback
 - pom.xml : Update javafx.version property from 27.0.1 to 26.0.2.
 - Tests pass.
 
-([6fcd303dacb3fb2](https://github.com/Lob2018/SudokuFX/commit/6fcd303dacb3fb261e86b04e74f4e626dd190e7a))
+([59629937b4559dd](https://github.com/Lob2018/SudokuFX/commit/59629937b4559dd02b9290742d0ff904eb3c08e2))
 
-# Standard commit message template
-#
-# Uncomment the appropriate line and add your commit description.
-#
-# To use this template, run:
-# git config --local commit.template .gitmessage
-#
-# To verify the template is applied, run:
-# git config --get commit.template
-
-# A new feature is introduced with the changes.
-# Clear pull request message templates :
-#✨ feat addition: Add [feature name]
-# ☑ Implement [functionality]
-# ☑ Any breaking change
-# ☑ Update or add tests
-#✨ feat:
-
-# A bug fix has occurred.
-# Clear pull request message templates :
-#🐛 fix [bug description]
-# ☑ Root cause [explanation]
-# ☑ Fix [changes]
-# ☑ Update or add tests
-#🐛 fix:
-
-# Changes that do not relate to a fix or feature and don&#x27;t modify src or test files
-# (for example updating dependencies)
-#🔧 chore:
-
-# Refactored code that neither fixes a bug nor adds a feature.
-# Clear pull request message templates :
-#♻️ refactor [feature name]
-# ☑ Any functionality changes
-# ☑ Verify tests pass
-#♻️ refactor:
-
-# Updates to documentation such as the README or other markdown.
 📚 docs Doxygen
 
-# Changes that do not affect the meaning of the code, likely related to code
-# formatting such as white-space, missing semi-colons, and so on.
-#📝 style:
-
-# Including new or correcting previous tests.
-#✅ test:
-
-# Performance improvements.
-#⚡ perf:
-
-# Continuous integration related.
-#👷 ci:
-
-# Changes that affect the build system or external dependencies.
-#🛠️ build:
-
-# Reverts a previous commit.
-#⏪ revert:
-
-([bcafad8b2f7d99e](https://github.com/Lob2018/SudokuFX/commit/bcafad8b2f7d99e24e94284ec90e14cb940f5afa))
+([008ec483a0fd7d3](https://github.com/Lob2018/SudokuFX/commit/008ec483a0fd7d3205d9959173fd9c21d1aed994))
 
 🔧 chore pom.xml: Bump project version to 1.11.6
 
@@ -349,23 +303,23 @@
 
 ♻️ refactor MyRegex, AbstractDataSourceConfig, ApplicationKeystore, GenerateSecret, IEncryptionService, IKeystore, SecretKeyEncryptionServiceAESGCM, Tests: Refactor sensitive data handling to use char arrays for enhanced memory security
 - MyRegex:
-	- Update validation methods to accept char[] instead of String for passwords
-	- Enhance Javadocs and refine exception handling
+    - Update validation methods to accept char[] instead of String for passwords
+    - Enhance Javadocs and refine exception handling
 - AbstractDataSourceConfig:
-	- Manage database credentials as char[] and ensure explicit memory clearing using Arrays.fill
+    - Manage database credentials as char[] and ensure explicit memory clearing using Arrays.fill
 - ApplicationKeystore:
-	- Convert username and password fields to char[] to avoid String pool persistence
-	- Update keystore password generation and credential encryption flows
+    - Convert username and password fields to char[] to avoid String pool persistence
+    - Update keystore password generation and credential encryption flows
 - GenerateSecret:
-	- Modify passay secret generation to return char[]
+    - Modify passay secret generation to return char[]
 - IEncryptionService:
-	- Change encryption and decryption signatures to process char[]
+    - Change encryption and decryption signatures to process char[]
 - IKeystore:
-	- Update credential retrieval methods to return char[]
+    - Update credential retrieval methods to return char[]
 - SecretKeyEncryptionServiceAESGCM:
-	- Implement secure char[] buffer management for AES-GCM cryptographic operations
+    - Implement secure char[] buffer management for AES-GCM cryptographic operations
 - Tests:
-	- Update unit and integration tests to support char[] changes and assertions
+    - Update unit and integration tests to support char[] changes and assertions
 - Tests pass.
 
 ([b53cc2e0a8b4986](https://github.com/Lob2018/SudokuFX/commit/b53cc2e0a8b49864dfb13310ec0ca02773a8ce24))
@@ -826,8 +780,8 @@
 ♻️ fix FileSystemManagerUTest, PlayerServiceUTest: Clean up unused code and reorganize test setup
 - FileSystemManagerUTest: Reorder lifecycle methods (BeforeEach, AfterEach) for clarity.
 - PlayerServiceUTest:
-	- Remove unused imports and member variables (GameRepository, GridRepository, IGridMapper).
-	- Convert local mocks to local variables within the setup method.
+    - Remove unused imports and member variables (GameRepository, GridRepository, IGridMapper).
+    - Convert local mocks to local variables within the setup method.
 - Tests pass.
 
 ([9653cb68ac90fc7](https://github.com/Lob2018/SudokuFX/commit/9653cb68ac90fc7eafa0a9c06a450adc98bd0b27))
@@ -1113,11 +1067,11 @@
 
 ♻️ refactor GenericListViewFactory, GenericListViewFactoryUTest: Update list selection to explicit confirmation
 - GenericListViewFactory:
-	- Replace automatic bidirectional binding with explicit event-based confirmation for ENTER/SPACE keys and double-clicks.
-	- Prevent premature property updates during list navigation.
+    - Replace automatic bidirectional binding with explicit event-based confirmation for ENTER/SPACE keys and double-clicks.
+    - Prevent premature property updates during list navigation.
 - GenericListViewFactoryUTest:
-	- Update player and game list selection tests to simulate KEY_PRESSED (ENTER) events.
-	- Assert property updates only occur after explicit confirmation, ensuring test alignment with the updated factory logic.
+    - Update player and game list selection tests to simulate KEY_PRESSED (ENTER) events.
+    - Assert property updates only occur after explicit confirmation, ensuring test alignment with the updated factory logic.
 - Tests pass.
 
 ([8aeead342206391](https://github.com/Lob2018/SudokuFX/commit/8aeead3422063916ee8fc9373fa5a9cc8f32d534))
@@ -1142,13 +1096,13 @@
 - GridService : Add duplicateGrid method for deep cloning of grid entities.
 - OptionsService : Add duplicateOptions method for deep cloning of user preferences.
 - PlayerService :
-	-Add createNewPlayerWithCurrent for managing complete dependency tree (Options, Grid, Game), handling persistence, entity unselection, and timestamp initialization via MyDateTime.
-	-Add generic findOrThrow utility for consistent entity resolution.
+    -Add createNewPlayerWithCurrent for managing complete dependency tree (Options, Grid, Game), handling persistence, entity unselection, and timestamp initialization via MyDateTime.
+    -Add generic findOrThrow utility for consistent entity resolution.
 - PlayerService : Update getPlayers sorting to be case-insensitive.
 - MainView :
-	-Replace new player label with editable TextField and configure bidirectional bindings to ViewModel.
-	-Implement real-time validation feedback using custom CSS pseudo-classes (name-valid, name-invalid, name-unavailable).
-	-Register keyboard listeners for ENTER (commit) and ESCAPE (rollback).
+    -Replace new player label with editable TextField and configure bidirectional bindings to ViewModel.
+    -Implement real-time validation feedback using custom CSS pseudo-classes (name-valid, name-invalid, name-unavailable).
+    -Register keyboard listeners for ENTER (commit) and ESCAPE (rollback).
 - BindingConfigurator : Add utility method for bidirectional TextField binding.
 - MenuPlayerViewModel : Implement state machine for name validation, editing lifecycle, and input filtering.
 - PlayerNameStatus : Add enum to track validation states.
@@ -1171,8 +1125,8 @@
 
 ♻️ refactor DynamicFontSize, DynamicFontSizeChangeE2ETest: Expose font size as read-only property
 -DynamicFontSize:
-	-Convert currentFontSize primitive to ReadOnlyDoubleWrapper
-	-Add currentFontSizeProperty method for reactive bindings
+    -Convert currentFontSize primitive to ReadOnlyDoubleWrapper
+    -Add currentFontSizeProperty method for reactive bindings
 -DynamicFontSizeChangeE2ETest: Update test assertions to use the new property method
 -Tests pass.
 
@@ -1397,24 +1351,24 @@
 
 ✨ feat GridMaster, GridViewModel, GridCellViewModel, I18n, : Overhaul difficulty entropy and implement manual solve mode
 - GridMaster:
-	- Implement bit-count based entropy calculation using Integer.bitCount.
-	- Add early pruning filter in grid generation to skip uniqueness checks on invalid entropy.
-	- Introduce local working arrays to eliminate GC pressure during stochastic search.
-	- Refactor difficulty dispatcher to use a unified generation pipeline.
+    - Implement bit-count based entropy calculation using Integer.bitCount.
+    - Add early pruning filter in grid generation to skip uniqueness checks on invalid entropy.
+    - Introduce local working arrays to eliminate GC pressure during stochastic search.
+    - Refactor difficulty dispatcher to use a unified generation pipeline.
 - IGridMaster:
-	- Redefine difficulty bounds (150-330) and hidden cells range (30-62).
+    - Redefine difficulty bounds (150-330) and hidden cells range (30-62).
 - GridCellViewModel:
-	- Consolidate TextArea key handling into a single EventFilter.
-	- Implement silent reset for identical digit re-entry to force property updates.
+    - Consolidate TextArea key handling into a single EventFilter.
+    - Implement silent reset for identical digit re-entry to force property updates.
 - GridViewModel:
-	- Implement real-time manual solving with cell anchoring and automatic rollback.
-	- Inject MenuSolveViewModel to synchronize solve percentage progress.
-	- Refactor handleCellTextChange into specialized play and solve flows.
-	- Enhance clearGrid to reset state without triggering redundant listeners.
+    - Implement real-time manual solving with cell anchoring and automatic rollback.
+    - Inject MenuSolveViewModel to synchronize solve percentage progress.
+    - Refactor handleCellTextChange into specialized play and solve flows.
+    - Enhance clearGrid to reset state without triggering redundant listeners.
 - I18n:
-	- Add toast.warning.gridviewmodel.nosolution for both English and French.
+    - Add toast.warning.gridviewmodel.nosolution for both English and French.
 - Tests:
-	- Update UTests to align with new entropy thresholds and constructor dependencies.
+    - Update UTests to align with new entropy thresholds and constructor dependencies.
 - Tests pass.
 
 ([530b886942eed33](https://github.com/Lob2018/SudokuFX/commit/530b886942eed331c24760cb8ac4a25ddbd364a6))
@@ -1529,12 +1483,12 @@
 
 ✨ feat SudokuFX-JVM.desktop, linuxRelease.sh: Add custom Linux metadata support
 - SudokuFX-JVM.desktop:
-	- Create desktop entry with StartupWMClass to fix taskbar window grouping.
-	- Set application category to Game.
+    - Create desktop entry with StartupWMClass to fix taskbar window grouping.
+    - Set application category to Game.
 - linuxRelease.sh:
-	- Resolve METADATA_DIR using absolute SCRIPT_DIR path for portability.
-	- Integrate resource-dir in jpackage command to override default desktop template.
-	- Add descriptive echo logs for metadata path resolution tracking.
+    - Resolve METADATA_DIR using absolute SCRIPT_DIR path for portability.
+    - Integrate resource-dir in jpackage command to override default desktop template.
+    - Add descriptive echo logs for metadata path resolution tracking.
 - Tests pass.
 
 ([8761c47c08d3fe0](https://github.com/Lob2018/SudokuFX/commit/8761c47c08d3fe0dd33a658f6a5fcf300724b671))
@@ -1594,19 +1548,19 @@ Fix badge link case sensitivity in README.md
 
 ⚡ perf Firework: Implement frame rate capping at 72 FPS
 - Firework:
-	- Add NS_PER_FRAME constant for 72 FPS timing.
-	- Add lastUpdate field to track frame intervals.
-	- Reset lastUpdate in firingProperty invalidation to ensure immediate start.
-	- Update AnimationTimer handle method to throttle logic and rendering based on elapsed time.
+    - Add NS_PER_FRAME constant for 72 FPS timing.
+    - Add lastUpdate field to track frame intervals.
+    - Reset lastUpdate in firingProperty invalidation to ensure immediate start.
+    - Update AnimationTimer handle method to throttle logic and rendering based on elapsed time.
 - Tests pass.
 
 ([e5540e7198f1690](https://github.com/Lob2018/SudokuFX/commit/e5540e7198f1690a2db471567a6c0cb7677d2942))
 
 🛠️ build .sdkmanrc, pom.xml: Fix Java executable resolution for JavaFX plugin
 - .sdkmanrc:
-	- Add java and maven version pinning.
+    - Add java and maven version pinning.
 - pom.xml:
-	- Add executable property to javafx-maven-plugin configuration using java.home to prevent execution error 2.
+    - Add executable property to javafx-maven-plugin configuration using java.home to prevent execution error 2.
 - Tests pass.
 
 ([865964952c66d04](https://github.com/Lob2018/SudokuFX/commit/865964952c66d047168317be6eaa5b6f163d1942))
@@ -1666,9 +1620,9 @@ Fix badge link case sensitivity in README.md
 
 🐛 fix VersionService: Handle explicit network IOExceptions for version check
 - VersionService:
-	- Add IOException catch block to distinguish immediate network infrastructure failures from timeouts.
-	- Log network error with full stack trace using ex.
-	- Update Task message with localized network error feedback.
+    - Add IOException catch block to distinguish immediate network infrastructure failures from timeouts.
+    - Log network error with full stack trace using ex.
+    - Update Task message with localized network error feedback.
 - Tests pass.
 
 ([a421bf77114f9a8](https://github.com/Lob2018/SudokuFX/commit/a421bf77114f9a8b31d8aaf9cc434828ebfcb1b2))
@@ -1846,16 +1800,16 @@ Fix badge link case sensitivity in README.md
 
 ✨ feat VersionService, VersionServiceITest: Optimize GitHub version check
 - VersionService:
-	- Switch from String to InputStream for HttpClient body handling to improve memory efficiency.
-	- Implement MAX_TAGS_RESPONSE_SIZE (64KB) and MAX_TAG_NAME_LENGTH (256) safety limits.
-	- Replace custom TagDto mapping with direct JsonNode tree parsing to reduce overhead and DTO dependency.
-	- Refine logging semantics (differentiate between WARN for empty/invalid data and ERROR for parsing failures).
-	- Simplify Javadoc and suppress specialized findbugs warnings for ObjectMapper reference.
+    - Switch from String to InputStream for HttpClient body handling to improve memory efficiency.
+    - Implement MAX_TAGS_RESPONSE_SIZE (64KB) and MAX_TAG_NAME_LENGTH (256) safety limits.
+    - Replace custom TagDto mapping with direct JsonNode tree parsing to reduce overhead and DTO dependency.
+    - Refine logging semantics (differentiate between WARN for empty/invalid data and ERROR for parsing failures).
+    - Simplify Javadoc and suppress specialized findbugs warnings for ObjectMapper reference.
 - VersionServiceITest:
-	- Update all existing tests to use ByteArrayInputStream and adjust mock generic types to HttpResponse&lt;InputStream&gt;.
-	- Align log assertions with new production message strings.
-	- Add coverage for empty response bodies, excessive tag lengths, and empty normalized names.
-	- Add test case for thread interruption handling.
+    - Update all existing tests to use ByteArrayInputStream and adjust mock generic types to HttpResponse&lt;InputStream&gt;.
+    - Align log assertions with new production message strings.
+    - Add coverage for empty response bodies, excessive tag lengths, and empty normalized names.
+    - Add test case for thread interruption handling.
 - Tests pass.
 
 ([daf508427b58826](https://github.com/Lob2018/SudokuFX/commit/daf508427b5882644512bdba7146a976caa402a3))
@@ -1866,20 +1820,20 @@ Fix badge link case sensitivity in README.md
 
 ♻️ refactor ExceptionTools, MapperUtils, ImageUtils, GridConverter, Options, PlayerLanguage, Coordinator, MenuOptionsViewModel, GridViewModel: Centralize error logging and standardize instantiation
 - ExceptionTools :
-	- Implemented private logAndInstantiate generic helper to unify &quot;██&quot; prefixed logging.
-	- Added logAndInstantiateIllegalArgument with cause support.
-	- Added logAndInstantiateIllegalState, logAndInstantiateUnsupportedOperation, and logAndInstantiateUncheckedIO.
-	- Refactored findSQLInvalidAuthException for better readability using pattern matching.
+    - Implemented private logAndInstantiate generic helper to unify &quot;██&quot; prefixed logging.
+    - Added logAndInstantiateIllegalArgument with cause support.
+    - Added logAndInstantiateIllegalState, logAndInstantiateUnsupportedOperation, and logAndInstantiateUncheckedIO.
+    - Refactored findSQLInvalidAuthException for better readability using pattern matching.
 - MapperUtils:
-	- Updated private constructor to use logAndInstantiateUnsupportedOperation.
+    - Updated private constructor to use logAndInstantiateUnsupportedOperation.
 - ImageUtils:
-	- Migrated manual logging and rethrows to ExceptionTools.
-	- Cleaned up redundant Logger instance.
+    - Migrated manual logging and rethrows to ExceptionTools.
+    - Cleaned up redundant Logger instance.
 - GridConverter:
-	- Refactored listToGridValue with Optional.orElseThrow and ExceptionTools validation.
-	- Standardized digit validation exceptions.
+    - Refactored listToGridValue with Optional.orElseThrow and ExceptionTools validation.
+    - Standardized digit validation exceptions.
 - Options, PlayerLanguage, Coordinator, MenuOptionsViewModel, GridViewModel:
-	- Replaced manual exception instantiation with standardized ExceptionTools calls.
+    - Replaced manual exception instantiation with standardized ExceptionTools calls.
 - Tests pass.
 
 ([40292f987b58d77](https://github.com/Lob2018/SudokuFX/commit/40292f987b58d77ad2e671be1102446f2e657ee6))
@@ -1996,24 +1950,24 @@ Fix badge link case sensitivity in README.md
 
 ♻️ refactor I18n, GrilleResolue, GrillesCrees, ViewModelsUTest: Secure data records and restrict Locale property access (SpotBugs)
 - I18n:
-	- Change Locale property to ReadOnlyObjectProperty using ReadOnlyObjectWrapper.
-	- Update Javadoc for localeProperty method.
+    - Change Locale property to ReadOnlyObjectProperty using ReadOnlyObjectWrapper.
+    - Update Javadoc for localeProperty method.
 - GrilleResolue:
-	- Add canonical constructor with fail-fast validation for grid array integrity.
-	- Implement defensive cloning in constructor and accessor to prevent representation exposure.
-	- Implement manual equals, hashCode, and toString to handle array content.
-	- Add CASES_NUMBER constant and Javadoc documentation.
+    - Add canonical constructor with fail-fast validation for grid array integrity.
+    - Implement defensive cloning in constructor and accessor to prevent representation exposure.
+    - Implement manual equals, hashCode, and toString to handle array content.
+    - Add CASES_NUMBER constant and Javadoc documentation.
 - GrillesCrees:
-	- Add canonical constructor with fail-fast validation for multiple grid arrays.
-	- Implement defensive cloning in constructor and accessors.
-	- Implement manual equals, hashCode, and toString to handle array contents.
-	- Add GRID_SIZE constant and Javadoc documentation.
+    - Add canonical constructor with fail-fast validation for multiple grid arrays.
+    - Implement defensive cloning in constructor and accessors.
+    - Implement manual equals, hashCode, and toString to handle array contents.
+    - Add GRID_SIZE constant and Javadoc documentation.
 - MenuMiniViewModelUTest, MenuNewViewModelUTest, MenuPlayerViewModelUTest, MenuSaveViewModelUTest, MenuSolveViewModelUTest, MenuMaxiViewModelUTest, MenuOptionsViewModelUTest:
-	- Update locale access to use getValue instead of get.
-	- Refactor tearDown logic to use setLocaleBundle for state restoration.
+    - Update locale access to use getValue instead of get.
+    - Refactor tearDown logic to use setLocaleBundle for state restoration.
 - GrilleResolueUTest, GrillesCreesUTest:
-	- Update tests to verify IllegalArgumentException throwing during instantiation.
-	- Adjust assertion messages to match new validation logic.
+    - Update tests to verify IllegalArgumentException throwing during instantiation.
+    - Adjust assertion messages to match new validation logic.
 - Tests pass.
 
 ([b30cdbd1b93e796](https://github.com/Lob2018/SudokuFX/commit/b30cdbd1b93e7966669556d70035e1f9a78cf893))
@@ -2032,14 +1986,14 @@ Fix badge link case sensitivity in README.md
 
 ♻️ refactor AudioService, AudioServiceUTest: Improve MediaPlayer lifecycle and playback initialization
 - AudioService
-	- Rename player to localEffectPlayer and declare it final for sound effects.
-	- Rename songPlayer to localSongPlayer during initialization to ensure thread safety and finality.
-	- Use setOnReady to trigger playback for both effects and background music to ensure the media is fully loaded.
-	- Update effectsPlayers and songPlayer references to use the improved local variables.
+    - Rename player to localEffectPlayer and declare it final for sound effects.
+    - Rename songPlayer to localSongPlayer during initialization to ensure thread safety and finality.
+    - Use setOnReady to trigger playback for both effects and background music to ensure the media is fully loaded.
+    - Update effectsPlayers and songPlayer references to use the improved local variables.
 - AudioServiceUTest
-	- Add triggerOnReady helper method to extract and run the setOnReady callback from mocks.
-	- Update PlayEffectTests and PlaySongTests to verify play() call after triggering the ready state.
-	- Fix TooFewActualInvocations in givenSameEffectKeyPlayedTwice_whenPlayEffect_thenPlayerReusedAndRestarted by ensuring the first asynchronous play() is executed before the second synchronous call.
+    - Add triggerOnReady helper method to extract and run the setOnReady callback from mocks.
+    - Update PlayEffectTests and PlaySongTests to verify play() call after triggering the ready state.
+    - Fix TooFewActualInvocations in givenSameEffectKeyPlayedTwice_whenPlayEffect_thenPlayerReusedAndRestarted by ensuring the first asynchronous play() is executed before the second synchronous call.
 - Tests pass.
 
 ([e0b8532dd709006](https://github.com/Lob2018/SudokuFX/commit/e0b8532dd7090068988b549d045e080cd4fe1d8e))
@@ -2067,19 +2021,19 @@ Fix badge link case sensitivity in README.md
 ♻️ refactor VersionService, MyRegex, VersionService, pom.xml: Implement hybrid 4-digit versioning and simplify comparison
 - Project: Bumped version to 1.3.0 in pom.xml.
 - MyRegex:
-	- Updated VERSION_PATTERN to support both X.Y.Z and X.Y.Z.W formats.
-	- Added segment length constraints (1-9 digits) to prevent Integer overflow.
-	- Optimized with a non-capturing group for the optional fourth segment.
+    - Updated VERSION_PATTERN to support both X.Y.Z and X.Y.Z.W formats.
+    - Added segment length constraints (1-9 digits) to prevent Integer overflow.
+    - Optimized with a non-capturing group for the optional fourth segment.
 - VersionService:
-	- Replaced complex compareVersions logic with a strict String.equals() check for version matching.
-	- Added a 1MB payload limit and null check on GitHub response body for memory safety.
-	- Refactored CURRENT_VERSION and parseResponse to use replaceFirst(&quot;^v&quot;, &quot;&quot;) for cleaner prefix removal.
-	- Improved asynchronous Task lifecycle management and logging.
-	- Simplified exception handling and removed unused imports (StringUtils, IOException).
+    - Replaced complex compareVersions logic with a strict String.equals() check for version matching.
+    - Added a 1MB payload limit and null check on GitHub response body for memory safety.
+    - Refactored CURRENT_VERSION and parseResponse to use replaceFirst(&quot;^v&quot;, &quot;&quot;) for cleaner prefix removal.
+    - Improved asynchronous Task lifecycle management and logging.
+    - Simplified exception handling and removed unused imports (StringUtils, IOException).
 - Documentation: Updated Javadoc for VersionService and MyRegex to reflect 4-digit support.
-	- Tests:
-	- Added parameterized tests in JVMApplicationPropertiesUTest for valid/invalid version formats.
-	- Updated VersionServiceITest to simulate 4-digit version transitions and matching logic.
+    - Tests:
+    - Added parameterized tests in JVMApplicationPropertiesUTest for valid/invalid version formats.
+    - Updated VersionServiceITest to simulate 4-digit version transitions and matching logic.
 - Tests pass.
 
 ([db4b3520b4dcabe](https://github.com/Lob2018/SudokuFX/commit/db4b3520b4dcabe05b606af9f3d6bb9301dfa096))
@@ -2182,24 +2136,24 @@ Fix badge link case sensitivity in README.md
 
 ✨ feat MainView, LevelInteractionHandler, GridViewModel, main-view.fxml, LevelInteractionHandler: Start to implement cyclical level generation and refactor level selection logic
 - MainView
-	- Replace individual handleXxxLevelShow methods with a generic handleLevelAction dispatcher.
-	- Add LevelInteractionHandler dependency.
-	- Annotate private event handlers with @FXML for consistency.
+    - Replace individual handleXxxLevelShow methods with a generic handleLevelAction dispatcher.
+    - Add LevelInteractionHandler dependency.
+    - Annotate private event handlers with @FXML for consistency.
 - LevelInteractionHandler
-	- Create new specialized handler for level interactions.
-	- Implement iterative selection cycle using a JavaFX Timeline.
-	- Add pattern matching for InputEvent (MouseEvent/KeyEvent) to distinguish between cycle start and application.
-	- Resolve button IDs to DifficultyLevel.
+    - Create new specialized handler for level interactions.
+    - Implement iterative selection cycle using a JavaFX Timeline.
+    - Add pattern matching for InputEvent (MouseEvent/KeyEvent) to distinguish between cycle start and application.
+    - Resolve button IDs to DifficultyLevel.
 - GridViewModel
-	- Add desiredPossibilities state with increment and reset logic.
-	- Introduce DESIRED_POSSIBILITIES_STEP and MAXIMUM_DESIRED_POSSIBILITIES_VALUE constants.
-	- Start to update setCurrentGridWithLevel to utilize the desiredPossibilities state during grid generation.
+    - Add desiredPossibilities state with increment and reset logic.
+    - Introduce DESIRED_POSSIBILITIES_STEP and MAXIMUM_DESIRED_POSSIBILITIES_VALUE constants.
+    - Start to update setCurrentGridWithLevel to utilize the desiredPossibilities state during grid generation.
 - main-view.fxml
-	- Bind level buttons to handleLevelAction for all relevant mouse and keyboard events.
+    - Bind level buttons to handleLevelAction for all relevant mouse and keyboard events.
 - LevelInteractionHandlerUTest :
-	- Add unit tests for the new interaction handler validating cycle start, level application, and exception handling.
+    - Add unit tests for the new interaction handler validating cycle start, level application, and exception handling.
 - Tests
-	- Pass.
+    - Pass.
 
 ([d0b8f4bfaf301d6](https://github.com/Lob2018/SudokuFX/commit/d0b8f4bfaf301d6fceb2ad68124b82afbd350afe))
 
@@ -5092,12 +5046,12 @@ This refactoring improves code readability, reduces error-prone array usage, and
 
 ([284015163f4ad81](https://github.com/Lob2018/SudokuFX/commit/284015163f4ad812fe727144e7fe0413100d0df3))
 
+## v2.0.0 - 2025-07-09
+
+
 🐛 fix pom.xml: remove macOS-x86_64 useless argument &lt;argument&gt;x86_64&lt;/argument&gt;
 
 ([0f130a330acaa5d](https://github.com/Lob2018/SudokuFX/commit/0f130a330acaa5dd4d02b20b0a63e4f824b5a4b3))
-
-## v2.0.0 - 2025-07-08
-
 
 📚 docs DOXYGEN
 
@@ -6359,9 +6313,6 @@ This refactoring improves code readability, reduces error-prone array usage, and
 - Enhance &#x60;getController&#x60; documentation for UI interaction handling.
 
 ([9d7d587120a14c2](https://github.com/Lob2018/SudokuFX/commit/9d7d587120a14c23fb058110533086df892f3d9d))
-
-## v3.0.0 - 2025-05-12
-
 
 ♻️ refactor pom.xml(Jacoco exclude) : Exclude internal classes of VersionService from JaCoCo coverage report
 
@@ -7750,6 +7701,9 @@ Chore flyway-database-hsqldb : Update
 
 ([095a81c6486dbdf](https://github.com/Lob2018/SudokuFX/commit/095a81c6486dbdff01df3cd1aa258764dd5cda10))
 
+## v1.0.0 - 2025-02-18
+
+
 Chore pom.xml : Rename arch to aarch64
 
 ([9dac4a2b1442577](https://github.com/Lob2018/SudokuFX/commit/9dac4a2b1442577cd04ba1a537114863b6d5b51c))
@@ -8360,9 +8314,6 @@ Feat CDS: Add CDS profile to prevent interactions with remote services during st
 - Update script commands to include -Dspring.profiles.active&#x3D;cds to activate the CDS profile during application training.
 
 ([e99d679a868b980](https://github.com/Lob2018/SudokuFX/commit/e99d679a868b980d4fd976a56ef218d5b1608e0f))
-
-## v1.0.0 - 2025-01-28
-
 
 Chore codeql-action : Updated
 
