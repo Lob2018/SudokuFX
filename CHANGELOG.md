@@ -4,6 +4,10 @@
 ## Unreleased - 2026-11-30
 
 
+🔧 chore requirements.txt: Bump the python-dependencies
+
+([b70654eeb02609e](https://github.com/Lob2018/SudokuFX/commit/b70654eeb02609e233a7c2948b556eb1a38f534a))
+
 🔧 chore maven-wrapper.properties, spring-boot-starter-parent, spotless-maven-plugin, datasource-proxy-spring-boot-starter: Bump the maven-dependencies
 
 ([4cbe195330e3f19](https://github.com/Lob2018/SudokuFX/commit/4cbe195330e3f19ff63f958b1779a0fb647cb5b2))
